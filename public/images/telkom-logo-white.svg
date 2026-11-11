@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 64" fill="none">
+  <!-- Telkom Indonesia Icon Mark -->
+  <g transform="translate(4, 4)">
+    <!-- Base Red Circle -->
+    <circle cx="28" cy="28" r="28" fill="#E1251B"/>
+    <!-- Gray/Silver Ring Segment -->
+    <path d="M28 4C14.745 4 4 14.745 4 28c0 4.148 1.053 8.05 2.91 11.458L16.2 33.2A17.9 17.9 0 0 1 14 28c0-7.732 6.268-14 14-14 3.79 0 7.23 1.51 9.76 3.96l7.15-7.15C40.67 6.7 34.69 4 28 4z" fill="#D4D4D8" opacity="0.9"/>
+    <!-- Stylized White Hand Grasping Globe -->
+    <path d="M28 14c-7.732 0-14 6.268-14 14 0 2.95.912 5.69 2.47 7.96l9.63-9.63a4.01 4.01 0 0 1 5.67 0 4.01 4.01 0 0 1 0 5.67l-9.36 9.36C24.49 41.7 26.19 42 28 42c7.732 0 14-6.268 14-14 0-7.732-6.268-14-14-14z" fill="#FFFFFF"/>
+    <circle cx="28" cy="28" r="5" fill="#E1251B"/>
+  </g>
+  
+  <!-- Telkom Indonesia Typography White Variant -->
+  <text x="74" y="33" font-family="'Plus Jakarta Sans', 'Inter', system-ui, sans-serif" font-size="24" font-weight="800" fill="#FFFFFF" letter-spacing="-0.5">Telkom</text>
+  <text x="162" y="33" font-family="'Plus Jakarta Sans', 'Inter', system-ui, sans-serif" font-size="24" font-weight="700" fill="#F4F4F5" letter-spacing="-0.5">Indonesia</text>
+  <text x="75" y="48" font-family="'Inter', system-ui, sans-serif" font-size="9" font-weight="600" fill="#E4E4E7" letter-spacing="2.5">TELDA LABUAN BAJO</text>
+</svg>

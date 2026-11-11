@@ -16,7 +16,7 @@
         .header {
             text-align: center;
             margin-bottom: 30px;
-            border-bottom: 3px double #1a1a1a;
+            border-bottom: 3px double #e1251b;
             padding-bottom: 10px;
         }
         .header h1 {
@@ -25,7 +25,7 @@
             font-weight: 800;
             text-transform: uppercase;
             letter-spacing: 0.5px;
-            color: #1b5394;
+            color: #e1251b;
         }
         .header p {
             margin: 5px 0 0 0;
@@ -115,8 +115,8 @@
             border: 1px solid #e5e7eb;
         }
         .btn-print {
-            background-color: #1b5394;
-            color: white;
+            background-color: #e1251b;
+            color: #ffffff;
             border: none;
             padding: 6px 16px;
             border-radius: 6px;
@@ -128,7 +128,7 @@
             gap: 6px;
         }
         .btn-print:hover {
-            background-color: #154175;
+            background-color: #c71f16;
         }
         .btn-close {
             background-color: #4b5563;
@@ -192,12 +192,12 @@
                         <div style="font-weight: 700;">{{ $item->pengguna?->nama_lengkap ?? 'Sistem' }}</div>
                         <div style="font-size: 9px; color: #4b5563; text-transform: uppercase;">{{ $item->pengguna?->role ?? 'Sistem' }}</div>
                     </td>
-                    <td style="font-weight: 600; color: #1b5394;">{{ $item->nama_aktivitas }}</td>
-                    <td>{{ $item->keterangan ?? '-' }}</td>
+                    <td style="font-weight: 600; color: #e1251b;">{{ $item->nama_aktivitas }}</td>
+                    <td>{{ $item->deskripsi }}</td>
                 </tr>
             @empty
                 <tr>
-                    <td colspan="5" style="text-align: center; padding: 30px; font-style: italic; color: #6b7280;">Tidak ada log aktivitas sistem tercatat.</td>
+                    <td colspan="5" style="text-align: center; padding: 30px; font-style: italic; color: #6b7280;">Tidak ada rekaman aktivitas yang ditemukan.</td>
                 </tr>
             @endforelse
         </tbody>
@@ -214,7 +214,7 @@
                 <td>
                     <div class="signature-title">Labuan Bajo, {{ now()->setTimezone('Asia/Makassar')->format('d F Y') }}</div>
                     <div class="signature-name">{{ auth()->user()->nama_lengkap }}</div>
-                    <div class="signature-role">Administrator Sistem / {{ auth()->user()->role }}</div>
+                    <div class="signature-role">Petugas Log / {{ auth()->user()->role }}</div>
                 </td>
             </tr>
         </table>

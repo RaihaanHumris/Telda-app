@@ -16,7 +16,7 @@
         .header {
             text-align: center;
             margin-bottom: 30px;
-            border-bottom: 3px double #1a1a1a;
+            border-bottom: 3px double #e1251b;
             padding-bottom: 10px;
         }
         .header h1 {
@@ -25,7 +25,7 @@
             font-weight: 800;
             text-transform: uppercase;
             letter-spacing: 0.5px;
-            color: #1b5394;
+            color: #e1251b;
         }
         .header p {
             margin: 5px 0 0 0;
@@ -147,8 +147,8 @@
             border: 1px solid #e5e7eb;
         }
         .btn-print {
-            background-color: #1b5394;
-            color: white;
+            background-color: #e1251b;
+            color: #ffffff;
             border: none;
             padding: 6px 16px;
             border-radius: 6px;
@@ -160,7 +160,7 @@
             gap: 6px;
         }
         .btn-print:hover {
-            background-color: #154175;
+            background-color: #c71f16;
         }
         .btn-close {
             background-color: #4b5563;
