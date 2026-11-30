@@ -58,7 +58,7 @@
                                 </div>
                             </td>
 
-                            <td class="px-6 py-5">
+                            <td class="px-6 py-5">     
                                 <span class="px-2.5 py-1 bg-slate-100 text-slate-700 border border-slate-200 rounded-md text-[10px] font-semibold uppercase tracking-wider">
                                     {{ $item->nama_aktivitas }}
                                 </span>
